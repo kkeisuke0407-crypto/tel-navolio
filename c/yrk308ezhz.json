@@ -1,0 +1,35 @@
+{
+  "name": "株式会社グッドリアルター",
+  "honor": "御中",
+  "at": "2026-12-03",
+  "numbers": [
+    {
+      "site": "電話帳ナビ",
+      "number": "070-3162-8003",
+      "access": 154,
+      "reviews": 1,
+      "url": "https://www.telnavi.jp/phone/07031628003"
+    },
+    {
+      "site": "電話帳ナビ",
+      "number": "050-3645-5010",
+      "access": 19,
+      "reviews": 1,
+      "url": "https://www.telnavi.jp/phone/05036455010"
+    },
+    {
+      "site": "電話帳ナビ",
+      "number": "080-7144-1184",
+      "access": 10,
+      "reviews": 1,
+      "url": "https://www.telnavi.jp/phone/08071441184"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6364-0935",
+      "access": 8,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_03_6364_0935.html"
+    }
+  ]
+}
