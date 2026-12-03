@@ -5,6 +5,20 @@
   "numbers": [
     {
       "site": "JPナンバー",
+      "number": "0800-500-3060",
+      "access": 16639,
+      "reviews": 74,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_500_3060.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-500-8581",
+      "access": 12099,
+      "reviews": 60,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_500_8581.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "03-6205-4437",
       "access": 595,
       "reviews": 2,
@@ -13,9 +27,16 @@
     {
       "site": "JPナンバー",
       "number": "03-6205-8870",
-      "access": 557,
+      "access": 558,
       "reviews": 6,
       "url": "https://www.jpnumber.com/numberinfo_03_6205_8870.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-833-331",
+      "access": 153,
+      "reviews": 3,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_833_331.html"
     }
   ]
 }

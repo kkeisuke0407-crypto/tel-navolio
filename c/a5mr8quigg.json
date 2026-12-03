@@ -6,9 +6,23 @@
     {
       "site": "JPナンバー",
       "number": "06-6147-4104",
-      "access": 520,
+      "access": 523,
       "reviews": 4,
       "url": "https://www.jpnumber.com/numberinfo_06_6147_4104.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-581-056",
+      "access": 85,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_581_056.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-2827-1491",
+      "access": 20,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_2827_1491.html"
     }
   ]
 }

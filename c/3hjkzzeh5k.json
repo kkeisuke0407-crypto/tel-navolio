@@ -12,10 +12,38 @@
     },
     {
       "site": "JPナンバー",
+      "number": "080-4155-3795",
+      "access": 980,
+      "reviews": 4,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_4155_3795.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "03-5777-0290",
       "access": 500,
       "reviews": 4,
       "url": "https://www.jpnumber.com/numberinfo_03_5777_0290.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-6308-0040",
+      "access": 482,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/numberinfo_06_6308_0040.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-3273-2242",
+      "access": 160,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_3273_2242.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-3312-5555",
+      "access": 19,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_3312_5555.html"
     }
   ]
 }

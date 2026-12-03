@@ -4,6 +4,13 @@
   "at": "2026-12-03",
   "numbers": [
     {
+      "site": "JPナンバー",
+      "number": "0800-600-0186",
+      "access": 7287,
+      "reviews": 42,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_600_0186.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "06-7526-6366",
       "access": 5202,
@@ -39,11 +46,25 @@
       "url": "https://www.telnavi.jp/phone/05031159688"
     },
     {
+      "site": "JPナンバー",
+      "number": "080-4857-1438",
+      "access": 2552,
+      "reviews": 19,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_4857_1438.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "06-7526-6629",
       "access": 2550,
       "reviews": 4,
       "url": "https://www.telnavi.jp/phone/0675266629"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-600-2865",
+      "access": 2256,
+      "reviews": 10,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_600_2865.html"
     },
     {
       "site": "電話帳ナビ",
@@ -68,6 +89,48 @@
     },
     {
       "site": "JPナンバー",
+      "number": "06-7777-6825",
+      "access": 1301,
+      "reviews": 8,
+      "url": "https://www.jpnumber.com/numberinfo_06_7777_6825.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-7062-1578",
+      "access": 1220,
+      "reviews": 16,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_7062_1578.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-805-1523",
+      "access": 1025,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_805_1523.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-600-1368",
+      "access": 1007,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_600_1368.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7526-6608",
+      "access": 932,
+      "reviews": 7,
+      "url": "https://www.jpnumber.com/numberinfo_06_7526_6608.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-6214-5610",
+      "access": 541,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_06_6214_5610.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "06-6241-5650",
       "access": 536,
       "reviews": 1,
@@ -75,10 +138,31 @@
     },
     {
       "site": "JPナンバー",
-      "number": "06-6214-5610",
-      "access": 532,
+      "number": "06-7526-6371",
+      "access": 419,
+      "reviews": 6,
+      "url": "https://www.jpnumber.com/numberinfo_06_7526_6371.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "050-3115-9652",
+      "access": 341,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/ipphone/numberinfo_050_3115_9652.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-9046-2570",
+      "access": 308,
+      "reviews": 4,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_9046_2570.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "050-3111-0338",
+      "access": 305,
       "reviews": 1,
-      "url": "https://www.jpnumber.com/numberinfo_06_6214_5610.html"
+      "url": "https://www.jpnumber.com/ipphone/numberinfo_050_3111_0338.html"
     },
     {
       "site": "JPナンバー",
@@ -86,6 +170,13 @@
       "access": 157,
       "reviews": 1,
       "url": "https://www.jpnumber.com/numberinfo_06_6214_5620.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "090-1328-6347",
+      "access": 97,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_090_1328_6347.html"
     }
   ]
 }

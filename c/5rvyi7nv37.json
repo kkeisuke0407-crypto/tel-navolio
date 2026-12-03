@@ -4,6 +4,27 @@
   "at": "2026-12-03",
   "numbers": [
     {
+      "site": "JPナンバー",
+      "number": "0422-66-2324",
+      "access": 83572,
+      "reviews": 692,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422662324"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-21-9350",
+      "access": 61328,
+      "reviews": 492,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422219350"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-1297",
+      "access": 56650,
+      "reviews": 351,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422671297"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "03-6871-8080",
       "access": 53808,
@@ -13,20 +34,41 @@
     {
       "site": "JPナンバー",
       "number": "03-6871-8080",
-      "access": 42717,
-      "reviews": 475,
+      "access": 44103,
+      "reviews": 484,
       "url": "https://www.jpnumber.com/numberinfo_03_6871_8080.html"
     },
     {
+      "site": "JPナンバー",
+      "number": "06-7670-0002",
+      "access": 28981,
+      "reviews": 247,
+      "url": "https://www.jpnumber.com/numberinfo_06_7670_0002.html"
+    },
+    {
       "site": "電話帳ナビ",
-      "number": "042-221-9350",
+      "number": "0422-21-9350",
       "access": 28204,
       "reviews": 234,
       "url": "https://www.telnavi.jp/phone/0422219350"
     },
     {
+      "site": "JPナンバー",
+      "number": "0422-29-2019",
+      "access": 19434,
+      "reviews": 153,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422292019"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-4400-9690",
+      "access": 17655,
+      "reviews": 175,
+      "url": "https://www.jpnumber.com/numberinfo_06_4400_9690.html"
+    },
+    {
       "site": "電話帳ナビ",
-      "number": "042-266-2324",
+      "number": "0422-66-2324",
       "access": 15670,
       "reviews": 152,
       "url": "https://www.telnavi.jp/phone/0422662324"
@@ -46,25 +88,459 @@
       "url": "https://www.telnavi.jp/phone/0676700002"
     },
     {
+      "site": "JPナンバー",
+      "number": "0422-67-2043",
+      "access": 11591,
+      "reviews": 76,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672043"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2257",
+      "access": 11311,
+      "reviews": 96,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672257"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2261",
+      "access": 10316,
+      "reviews": 71,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672261"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-1531",
+      "access": 10113,
+      "reviews": 72,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422671531"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2009",
+      "access": 9814,
+      "reviews": 64,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672009"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2788",
+      "access": 9588,
+      "reviews": 77,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672788"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2718",
+      "access": 9520,
+      "reviews": 68,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672718"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2162",
+      "access": 9202,
+      "reviews": 70,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672162"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2181",
+      "access": 9186,
+      "reviews": 68,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672181"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2035",
+      "access": 9149,
+      "reviews": 84,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672035"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-1892",
+      "access": 9105,
+      "reviews": 80,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422671892"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2728",
+      "access": 8900,
+      "reviews": 66,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672728"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2593",
+      "access": 8703,
+      "reviews": 75,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672593"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2232",
+      "access": 8629,
+      "reviews": 62,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672232"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2552",
+      "access": 8619,
+      "reviews": 56,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672552"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2623",
+      "access": 8400,
+      "reviews": 68,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672623"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2112",
+      "access": 8353,
+      "reviews": 59,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672112"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3189",
+      "access": 8255,
+      "reviews": 72,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673189"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2231",
+      "access": 8069,
+      "reviews": 55,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672231"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2310",
+      "access": 8020,
+      "reviews": 66,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672310"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2392",
+      "access": 7682,
+      "reviews": 74,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672392"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2209",
+      "access": 7666,
+      "reviews": 69,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672209"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2255",
+      "access": 7625,
+      "reviews": 72,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672255"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2498",
+      "access": 7559,
+      "reviews": 63,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672498"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2694",
+      "access": 7476,
+      "reviews": 44,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672694"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2568",
+      "access": 7376,
+      "reviews": 46,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672568"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2519",
+      "access": 7116,
+      "reviews": 50,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672519"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2323",
+      "access": 7070,
+      "reviews": 47,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672323"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3185",
+      "access": 6905,
+      "reviews": 55,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673185"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2706",
+      "access": 6832,
+      "reviews": 68,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672706"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2532",
+      "access": 6831,
+      "reviews": 42,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672532"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2400",
+      "access": 6580,
+      "reviews": 54,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672400"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3006",
+      "access": 6440,
+      "reviews": 49,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673006"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2799",
+      "access": 6410,
+      "reviews": 47,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672799"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2965",
+      "access": 6348,
+      "reviews": 58,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672965"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2103",
+      "access": 6304,
+      "reviews": 51,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672103"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2909",
+      "access": 6222,
+      "reviews": 55,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672909"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2479",
+      "access": 5882,
+      "reviews": 35,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672479"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3170",
+      "access": 5841,
+      "reviews": 51,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673170"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3064",
+      "access": 5789,
+      "reviews": 55,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673064"
+    },
+    {
       "site": "電話帳ナビ",
-      "number": "042-269-5359",
+      "number": "0422-69-5359",
       "access": 5788,
       "reviews": 10,
       "url": "https://www.telnavi.jp/phone/0422695359"
     },
     {
       "site": "JPナンバー",
+      "number": "0422-67-2966",
+      "access": 5786,
+      "reviews": 53,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672966"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2888",
+      "access": 5683,
+      "reviews": 31,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672888"
+    },
+    {
+      "site": "JPナンバー",
       "number": "06-7708-8777",
-      "access": 5589,
+      "access": 5598,
       "reviews": 55,
       "url": "https://www.jpnumber.com/numberinfo_06_7708_8777.html"
     },
     {
       "site": "電話帳ナビ",
-      "number": "042-267-3761",
+      "number": "0422-67-3761",
       "access": 5581,
       "reviews": 10,
       "url": "https://www.telnavi.jp/phone/0422673761"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2256",
+      "access": 5078,
+      "reviews": 37,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672256"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2902",
+      "access": 5077,
+      "reviews": 35,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672902"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3157",
+      "access": 5060,
+      "reviews": 37,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673157"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2755",
+      "access": 4950,
+      "reviews": 32,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672755"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3143",
+      "access": 4940,
+      "reviews": 20,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673143"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7223-8812",
+      "access": 4702,
+      "reviews": 40,
+      "url": "https://www.jpnumber.com/numberinfo_06_7223_8812.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-1921",
+      "access": 4348,
+      "reviews": 26,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422671921"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-3207",
+      "access": 4295,
+      "reviews": 23,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422673207"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2098",
+      "access": 3945,
+      "reviews": 38,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672098"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2341",
+      "access": 3845,
+      "reviews": 38,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672341"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2482",
+      "access": 3772,
+      "reviews": 26,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672482"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2964",
+      "access": 3626,
+      "reviews": 27,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672964"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8763",
+      "access": 3414,
+      "reviews": 21,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8763.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8769",
+      "access": 2901,
+      "reviews": 18,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8769.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8765",
+      "access": 2775,
+      "reviews": 27,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8765.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8772",
+      "access": 2668,
+      "reviews": 25,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8772.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7223-8823",
+      "access": 2389,
+      "reviews": 23,
+      "url": "https://www.jpnumber.com/numberinfo_06_7223_8823.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8773",
+      "access": 2324,
+      "reviews": 23,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8773.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8774",
+      "access": 1716,
+      "reviews": 16,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8774.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2882",
+      "access": 1590,
+      "reviews": 3,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672882"
     },
     {
       "site": "電話帳ナビ",
@@ -76,16 +552,93 @@
     {
       "site": "JPナンバー",
       "number": "0422-21-1040",
-      "access": 1344,
+      "access": 1425,
       "reviews": 12,
-      "url": "https://www.jpnumber.com/numberinfo_0422_21_1040.html"
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422211040"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7223-8825",
+      "access": 1424,
+      "reviews": 9,
+      "url": "https://www.jpnumber.com/numberinfo_06_7223_8825.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7708-8771",
+      "access": 1423,
+      "reviews": 15,
+      "url": "https://www.jpnumber.com/numberinfo_06_7708_8771.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6844-3113",
+      "access": 1260,
+      "reviews": 11,
+      "url": "https://www.jpnumber.com/numberinfo_03_6844_3113.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-67-2243",
+      "access": 1215,
+      "reviews": 3,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422672243"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0422-29-2010",
+      "access": 1134,
+      "reviews": 5,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0422292010"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7223-8816",
+      "access": 1102,
+      "reviews": 11,
+      "url": "https://www.jpnumber.com/numberinfo_06_7223_8816.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7223-8817",
+      "access": 1018,
+      "reviews": 12,
+      "url": "https://www.jpnumber.com/numberinfo_06_7223_8817.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6846-1212",
+      "access": 726,
+      "reviews": 8,
+      "url": "https://www.jpnumber.com/numberinfo_03_6846_1212.html"
     },
     {
       "site": "JPナンバー",
       "number": "03-6887-7111",
-      "access": 363,
+      "access": 369,
       "reviews": 2,
       "url": "https://www.jpnumber.com/numberinfo_03_6887_7111.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6887-7112",
+      "access": 139,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_6887_7112.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-7526-2307",
+      "access": 109,
+      "reviews": 3,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_7526_2307.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6910-5208",
+      "access": 92,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_03_6910_5208.html"
     },
     {
       "site": "JPナンバー",

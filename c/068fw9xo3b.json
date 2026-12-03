@@ -13,16 +13,37 @@
     {
       "site": "JPナンバー",
       "number": "052-589-9700",
-      "access": 226,
+      "access": 231,
       "reviews": 1,
-      "url": "https://www.jpnumber.com/numberinfo_052_589_9700.html"
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0525899700"
     },
     {
       "site": "JPナンバー",
       "number": "03-5363-6260",
-      "access": 94,
+      "access": 97,
       "reviews": 0,
       "url": "https://www.jpnumber.com/numberinfo_03_5363_6260.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-5363-6252",
+      "access": 69,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_5363_6252.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "052-589-9701",
+      "access": 42,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0525899701"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-333-640",
+      "access": 25,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_333_640.html"
     }
   ]
 }

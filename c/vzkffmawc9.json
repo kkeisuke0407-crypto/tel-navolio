@@ -25,6 +25,13 @@
       "url": "https://www.jpnumber.com/numberinfo_03_6694_3978.html"
     },
     {
+      "site": "JPナンバー",
+      "number": "06-7777-9310",
+      "access": 437,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_06_7777_9310.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "080-9209-1822",
       "access": 410,
@@ -39,11 +46,60 @@
       "url": "https://www.jpnumber.com/mobile/numberinfo_080_4339_2159.html"
     },
     {
+      "site": "JPナンバー",
+      "number": "090-2537-1975",
+      "access": 111,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_090_2537_1975.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "090-1990-4081",
+      "access": 107,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_090_1990_4081.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "080-7524-7764",
       "access": 93,
       "reviews": 3,
       "url": "https://www.telnavi.jp/phone/08075247764"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "050-5785-9507",
+      "access": 66,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/ipphone/numberinfo_050_5785_9507.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "045-595-9208",
+      "access": 64,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0455959208"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "052-990-9103",
+      "access": 51,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0529909103"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "092-791-9866",
+      "access": 42,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0927919866"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "011-211-0869",
+      "access": 36,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0112110869"
     }
   ]
 }

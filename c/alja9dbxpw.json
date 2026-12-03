@@ -27,7 +27,7 @@
     {
       "site": "JPナンバー",
       "number": "03-6892-3888",
-      "access": 4510,
+      "access": 4540,
       "reviews": 29,
       "url": "https://www.jpnumber.com/numberinfo_03_6892_3888.html"
     },
@@ -53,6 +53,13 @@
       "url": "https://www.telnavi.jp/phone/0368920448"
     },
     {
+      "site": "JPナンバー",
+      "number": "0120-999-971",
+      "access": 1557,
+      "reviews": 15,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_999_971.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "022-208-0226",
       "access": 1154,
@@ -60,11 +67,53 @@
       "url": "https://www.telnavi.jp/phone/0222080226"
     },
     {
+      "site": "JPナンバー",
+      "number": "03-6892-0438",
+      "access": 1042,
+      "reviews": 12,
+      "url": "https://www.jpnumber.com/numberinfo_03_6892_0438.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "070-6486-5541",
       "access": 938,
       "reviews": 2,
       "url": "https://www.telnavi.jp/phone/07064865541"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-5413-3910",
+      "access": 396,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_03_5413_3910.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "070-1543-0298",
+      "access": 315,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_070_1543_0298.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "070-1297-7229",
+      "access": 308,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_070_1297_7229.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "092-687-5766",
+      "access": 232,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0926875766"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-7002-1676",
+      "access": 27,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_7002_1676.html"
     }
   ]
 }

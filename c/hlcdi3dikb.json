@@ -5,10 +5,52 @@
   "numbers": [
     {
       "site": "JPナンバー",
+      "number": "0800-222-2115",
+      "access": 7738,
+      "reviews": 137,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_222_2115.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "03-6633-7132",
       "access": 5253,
       "reviews": 30,
       "url": "https://www.jpnumber.com/numberinfo_03_6633_7132.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "070-3108-7131",
+      "access": 2057,
+      "reviews": 30,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_070_3108_7131.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-3022-7133",
+      "access": 1633,
+      "reviews": 18,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_3022_7133.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "070-1597-7130",
+      "access": 588,
+      "reviews": 6,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_070_1597_7130.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-979-001",
+      "access": 163,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_979_001.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6665-7132",
+      "access": 16,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_6665_7132.html"
     }
   ]
 }

@@ -5,10 +5,24 @@
   "numbers": [
     {
       "site": "JPナンバー",
+      "number": "0120-933-192",
+      "access": 3120,
+      "reviews": 8,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_933_192.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "03-3347-2414",
       "access": 2131,
       "reviews": 2,
       "url": "https://www.jpnumber.com/numberinfo_03_3347_2414.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-3347-2602",
+      "access": 826,
+      "reviews": 3,
+      "url": "https://www.jpnumber.com/numberinfo_03_3347_2602.html"
     },
     {
       "site": "JPナンバー",
@@ -19,10 +33,45 @@
     },
     {
       "site": "JPナンバー",
+      "number": "03-6279-4711",
+      "access": 492,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/numberinfo_03_6279_4711.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "0120-411-047",
-      "access": 460,
+      "access": 466,
       "reviews": 8,
       "url": "https://www.jpnumber.com/freedial/numberinfo_0120_411_047.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6684-2462",
+      "access": 437,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_03_6684_2462.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-5980-7689",
+      "access": 164,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_5980_7689.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-411-040",
+      "access": 35,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_411_040.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-3347-2300",
+      "access": 20,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_3347_2300.html"
     }
   ]
 }

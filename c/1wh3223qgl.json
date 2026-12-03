@@ -5,10 +5,38 @@
   "numbers": [
     {
       "site": "JPナンバー",
+      "number": "0800-919-0675",
+      "access": 6605,
+      "reviews": 34,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_919_0675.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-919-0691",
+      "access": 6316,
+      "reviews": 15,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_919_0691.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "06-7660-1031",
       "access": 1276,
       "reviews": 2,
       "url": "https://www.jpnumber.com/numberinfo_06_7660_1031.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-919-5552",
+      "access": 441,
+      "reviews": 2,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_919_5552.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "06-7660-1032",
+      "access": 45,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_06_7660_1032.html"
     }
   ]
 }

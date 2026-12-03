@@ -4,6 +4,20 @@
   "at": "2026-12-03",
   "numbers": [
     {
+      "site": "JPナンバー",
+      "number": "092-722-6602",
+      "access": 13323,
+      "reviews": 57,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0927226602"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "092-722-5440",
+      "access": 12076,
+      "reviews": 57,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0927225440"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "092-722-6602",
       "access": 11599,
@@ -37,6 +51,13 @@
       "access": 186,
       "reviews": 3,
       "url": "https://www.telnavi.jp/phone/0927226605"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0120-461-377",
+      "access": 18,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_461_377.html"
     }
   ]
 }

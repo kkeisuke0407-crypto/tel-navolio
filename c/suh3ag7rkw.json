@@ -46,6 +46,13 @@
       "url": "https://www.telnavi.jp/phone/0364398933"
     },
     {
+      "site": "JPナンバー",
+      "number": "0120-983-789",
+      "access": 1141,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0120_983_789.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "045-900-5586",
       "access": 759,
@@ -65,6 +72,13 @@
       "access": 459,
       "reviews": 1,
       "url": "https://www.telnavi.jp/phone/08071983472"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-5784-7728",
+      "access": 64,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_5784_7728.html"
     }
   ]
 }

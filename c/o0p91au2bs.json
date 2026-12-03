@@ -4,18 +4,18 @@
   "at": "2026-12-03",
   "numbers": [
     {
+      "site": "JPナンバー",
+      "number": "03-6804-5506",
+      "access": 1370,
+      "reviews": 4,
+      "url": "https://www.jpnumber.com/numberinfo_03_6804_5506.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "052-204-6655",
       "access": 1335,
       "reviews": 1,
       "url": "https://www.telnavi.jp/phone/0522046655"
-    },
-    {
-      "site": "JPナンバー",
-      "number": "03-6804-5506",
-      "access": 1322,
-      "reviews": 4,
-      "url": "https://www.jpnumber.com/numberinfo_03_6804_5506.html"
     },
     {
       "site": "電話帳ナビ",
@@ -53,6 +53,13 @@
       "url": "https://www.telnavi.jp/phone/0822626655"
     },
     {
+      "site": "JPナンバー",
+      "number": "06-6211-5565",
+      "access": 392,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/numberinfo_06_6211_5565.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "0120-553-943",
       "access": 340,
@@ -60,11 +67,25 @@
       "url": "https://www.telnavi.jp/phone/0120553943"
     },
     {
+      "site": "JPナンバー",
+      "number": "092-739-6652",
+      "access": 253,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0927396652"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "048-871-5509",
       "access": 253,
       "reviews": 0,
       "url": "https://www.telnavi.jp/phone/0488715509"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "046-888-7641",
+      "access": 49,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0468887641"
     }
   ]
 }

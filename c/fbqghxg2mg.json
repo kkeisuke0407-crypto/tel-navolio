@@ -5,6 +5,13 @@
   "numbers": [
     {
       "site": "JPナンバー",
+      "number": "03-5937-0823",
+      "access": 8063,
+      "reviews": 36,
+      "url": "https://www.jpnumber.com/numberinfo_03_5937_0823.html"
+    },
+    {
+      "site": "JPナンバー",
       "number": "03-6264-2587",
       "access": 3132,
       "reviews": 12,
@@ -16,6 +23,13 @@
       "access": 1654,
       "reviews": 5,
       "url": "https://www.telnavi.jp/phone/0368206028"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "052-212-5986",
+      "access": 1193,
+      "reviews": 11,
+      "url": "https://www.jpnumber.com/searchnumber.do?number=0522125986"
     },
     {
       "site": "電話帳ナビ",
@@ -30,6 +44,13 @@
       "access": 297,
       "reviews": 0,
       "url": "https://www.telnavi.jp/phone/0529902645"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6264-2585",
+      "access": 38,
+      "reviews": 0,
+      "url": "https://www.jpnumber.com/numberinfo_03_6264_2585.html"
     },
     {
       "site": "電話帳ナビ",

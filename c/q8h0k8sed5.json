@@ -13,8 +13,8 @@
     {
       "site": "JPナンバー",
       "number": "03-5759-5454",
-      "access": 11343,
-      "reviews": 85,
+      "access": 11426,
+      "reviews": 105,
       "url": "https://www.jpnumber.com/numberinfo_03_5759_5454.html"
     },
     {
@@ -32,6 +32,27 @@
       "url": "https://www.telnavi.jp/phone/08007770028"
     },
     {
+      "site": "JPナンバー",
+      "number": "0800-777-0028",
+      "access": 8254,
+      "reviews": 95,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_777_0028.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6721-6638",
+      "access": 5758,
+      "reviews": 28,
+      "url": "https://www.jpnumber.com/numberinfo_03_6721_6638.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "0800-300-5591",
+      "access": 5367,
+      "reviews": 47,
+      "url": "https://www.jpnumber.com/freedial/numberinfo_0800_300_5591.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "03-4221-1770",
       "access": 3977,
@@ -46,11 +67,39 @@
       "url": "https://www.telnavi.jp/phone/08030882988"
     },
     {
+      "site": "JPナンバー",
+      "number": "03-6316-1220",
+      "access": 1497,
+      "reviews": 7,
+      "url": "https://www.jpnumber.com/numberinfo_03_6316_1220.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6721-6636",
+      "access": 1496,
+      "reviews": 21,
+      "url": "https://www.jpnumber.com/numberinfo_03_6721_6636.html"
+    },
+    {
       "site": "電話帳ナビ",
       "number": "080-7333-2966",
       "access": 1313,
       "reviews": 6,
       "url": "https://www.telnavi.jp/phone/08073332966"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-4221-1770",
+      "access": 1191,
+      "reviews": 6,
+      "url": "https://www.jpnumber.com/numberinfo_03_4221_1770.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "03-6627-6312",
+      "access": 1161,
+      "reviews": 11,
+      "url": "https://www.jpnumber.com/numberinfo_03_6627_6312.html"
     },
     {
       "site": "電話帳ナビ",
@@ -65,6 +114,27 @@
       "access": 960,
       "reviews": 6,
       "url": "https://www.telnavi.jp/phone/0366276312"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-3088-2988",
+      "access": 528,
+      "reviews": 5,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_3088_2988.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-7333-2964",
+      "access": 322,
+      "reviews": 6,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_7333_2964.html"
+    },
+    {
+      "site": "JPナンバー",
+      "number": "080-3088-3064",
+      "access": 196,
+      "reviews": 1,
+      "url": "https://www.jpnumber.com/mobile/numberinfo_080_3088_3064.html"
     }
   ]
 }
